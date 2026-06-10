@@ -1,0 +1,6 @@
+{
+  "name": "Visualizador de Datos Interactivo",
+  "description": "Panel interactivo para importar, mapear y visualizar conjuntos de datos de forma dinámica con gráficos personalizables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
